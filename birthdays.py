@@ -1,3 +1,10 @@
+"""
+birthdays.py
+
+Questo modulo gestisce una piccola rubrica di compleanni e fornisce funzioni per:
+- stampare tutti i compleanni disponibili
+- recuperare il compleanno associato a un nome
+"""
 birthdays = {
     'Albert Einstein': '03/14/1879',
     'Benjamin Franklin': '01/17/1706',
@@ -9,7 +16,9 @@ def print_birthdays():
     print('Welcome to the birthday dictionary. We know the birthdays of these people:')
     for name in birthdays:
         print(name)
-
+    """
+    Stampa a schermo tutti i compleanni presenti nella rubrica.
+    """
 def return_birthday(name):
     if name in birthdays:
         print('{}\'s birthday is {}.'.format(name, birthdays[name]))
